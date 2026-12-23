@@ -5,4 +5,10 @@ return function(ctx)
     position = "0x0",
     scale = 1.25,
   })
+  ctx.hl.monitor({
+    output = "DP-3",
+    mode = "5120x2160@59.985",
+    position = "-939x-1441",
+    scale = 1.50,
+  })
 end

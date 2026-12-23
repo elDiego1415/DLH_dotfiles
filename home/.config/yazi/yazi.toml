@@ -23,7 +23,7 @@ image_quality = 85
 
 [opener]
 edit = [
-  { run = '${EDITOR:-nvim} "$@"', block = true, desc = "$EDITOR", for = "unix" },
+  { run = 'nvim "$@"', block = true, desc = "Neovim", for = "unix" },
 ]
 open = [
   { run = 'xdg-open "$1"', orphan = true, desc = "Abrir", for = "linux" },

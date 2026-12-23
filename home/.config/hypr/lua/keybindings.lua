@@ -2,6 +2,7 @@ return function(ctx)
   local dsp = ctx.dsp
   local h = ctx.helpers
   local programs = ctx.programs
+  local hl = ctx.hl
 
   h.each({
     { "Return", h.exec(programs.terminal) },
@@ -11,7 +12,14 @@ return function(ctx)
     { "V", dsp.window.float({ action = "toggle" }) },
     { "R", h.exec(programs.menu) },
     { "P", dsp.window.pseudo() },
-    { "J", dsp.layout("togglesplit") },
+    { "J", function()
+      local workspace = hl.get_active_special_workspace() or hl.get_active_workspace()
+      if workspace and workspace.tiled_layout == "master" then
+        hl.dispatch(dsp.layout("swapwithmaster"))
+      else
+        hl.dispatch(dsp.layout("togglesplit"))
+      end
+    end },
     { "SPACE", h.exec("~/scripts/menu-ia.sh") },
     { "SHIFT + S", h.exec("hyprshot -m region") },
     { "L", h.exec("~/scripts/hyprlock-current-wallpaper.sh") },

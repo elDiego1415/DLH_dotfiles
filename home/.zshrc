@@ -1,4 +1,7 @@
 # Created by newuser for 5.9
+# Disable the terminal bell (including when completion needs another Tab).
+unsetopt BEEP
+
 if command -v fastfetch >/dev/null 2>&1; then
     fastfetch
 fi
@@ -62,3 +65,7 @@ function cmatrix() {
         command cmatrix "$@"
     fi
 }
+
+if command -v thefuck >/dev/null 2>&1; then
+    eval "$(thefuck --alias)"
+fi

@@ -22,7 +22,7 @@ fi
 
 : > "$ERR_FILE"
 
-opcion=$(printf '%s\n' "󰚩  Codex" "󰧑  Opencode" | wofi --conf "$CONFIG" --style "$STYLE" --cache-file /dev/null -dmenu 2>"$ERR_FILE")
+opcion=$(printf '%s\n' "󰚩  Codex" "󰧑  Opencode" "img:$HOME/.config/wofi/claude-code.svg:text:Claude Code" | wofi --conf "$CONFIG" --style "$STYLE" --cache-file /dev/null -dmenu 2>"$ERR_FILE")
 status=$?
 
 if (( status != 0 )); then
@@ -41,6 +41,10 @@ case "$opcion" in
 
 	"󰧑  Opencode")
 		kitty -e opencode &
+	;;
+
+	"Claude Code")
+		kitty -e claude &
 	;;
 
 	"")

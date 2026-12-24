@@ -27,7 +27,10 @@ tooltip label {
 #custom-logo,
 #workspaces,
 #clock,
+#cpu,
 #mpris,
+#custom-control,
+#custom-clipboard,
 #tray,
 #memory,
 #network,
@@ -139,6 +142,17 @@ tooltip label {
   color: #fab387;
 }
 
+#cpu,
+#disk,
+#custom-control {
+  margin: 5px 0;
+  border-left: 1px solid rgba(205, 214, 244, 0.18);
+}
+
+#cpu { color: #cba6f7; }
+#custom-control { color: #89b4fa; }
+#custom-clipboard { color: #cba6f7; }
+
 #network {
   min-width: 22px;
   margin: 5px 0;
@@ -170,7 +184,7 @@ tooltip label {
   margin: 5px 0;
   border-left: 1px solid rgba(205, 214, 244, 0.18);
   padding-right: 11px;
-  color: #eba0ac;
+  color: #f38ba8;
 }
 
 #battery.charging,

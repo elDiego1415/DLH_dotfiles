@@ -8,7 +8,7 @@ return function(ctx)
       border_size = 2,
       col = {
         active_border = {
-          colors = { "rgba(cba6f7ff)", "rgba(f38ba8ff)" },
+          colors = { "rgba(cba6f7ee)", "rgba(cba6f7ee)" },
           angle = 90,
         },
         inactive_border = "rgba(44475aff)",

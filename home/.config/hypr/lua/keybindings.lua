@@ -21,6 +21,7 @@ return function(ctx)
       end
     end },
     { "SPACE", h.exec("~/scripts/menu-ia.sh") },
+    { "CTRL + SPACE", h.exec("~/scripts/control-menu.sh") },
     { "SHIFT + S", h.exec("hyprshot -m region") },
     { "L", h.exec("~/scripts/hyprlock-current-wallpaper.sh") },
     { "S", h.exec("hyprshot -m output") },

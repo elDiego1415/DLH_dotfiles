@@ -5,7 +5,7 @@
 
 window {
   margin: 0;
-  border: 2px solid #44475a;
+  border: 1px solid rgba(203, 166, 247, 0.42);
   border-radius: 8px;
   background-color: rgba(24, 24, 37, 0.96);
 }
@@ -20,7 +20,7 @@ window {
   min-height: 34px;
   margin: 0 0 6px 0;
   padding: 0 10px;
-  border: 1px solid #44475a;
+  border: 1px solid rgba(205, 214, 244, 0.16);
   border-radius: 6px;
   background-color: rgba(24, 24, 37, 0.80);
   color: #cdd6f4;

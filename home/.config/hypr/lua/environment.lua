@@ -4,6 +4,8 @@ return function(ctx)
     { "XCURSOR_THEME", "Moga-Black" },
     { "HYPRCURSOR_THEME", "Moga-Black" },
     { "HYPRCURSOR_SIZE", "24" },
+    { "GTK_THEME", "Adwaita:dark" },
+    { "QT_QPA_PLATFORMTHEME", "gtk3" },
     { "ELECTRON_OZONE_PLATFORM_HINT", "wayland" },
     { "HYPRSHOT_DIR", "/home/diego/capturas" },
   }, function(env)

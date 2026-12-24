@@ -43,6 +43,12 @@ También admite `./install.sh --adopt` para adoptar archivos existentes. Esta op
 - Terminal y CLI: `kitty`, `nvim`, `btop`, `fastfetch`, `yazi`, `lsd`, `lazygit`, `cava`
 - Otros: `quickshell`, `waypaper`, `mpv`, scripts personales
 
+## Atajos y control rápido
+
+- `Super + Ctrl + Espacio` abre el centro de control de Wofi para red, Bluetooth, audio, fondos, capturas, bloqueo y energía.
+- El icono de ajustes en Waybar abre el mismo menú.
+- Waybar muestra uso de CPU, RAM y espacio de la partición raíz; pasa el cursor por RAM para ver el detalle.
+
 ## Restauracion
 
 Consulta `RESTORE.md` para reinstalar paquetes y volver a enlazar la configuracion.
